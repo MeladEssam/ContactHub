@@ -582,13 +582,8 @@ function searchContacts() {
                           Emergency
                         </div>`
                         : ``
-                    }
-                        
-                       
-                        
-                        
-                       
-                    </div>
+                    }     
+                  </div>
 
                 `
                 : ``
@@ -943,7 +938,7 @@ function displayFavouritesOnDesktop() {
                 </div>`;
   }
 }
-
+// toggle favourite
 function toggleFavourite(index) {
   //update isFavourte
   contactList[index].isFavourite = !contactList[index].isFavourite;
@@ -953,6 +948,7 @@ function toggleFavourite(index) {
   //display
   displayAllContacts();
 }
+// toggle emergency
 function toggleEmegency(index) {
   //update isEmergency
   contactList[index].isEmegency = !contactList[index].isEmegency;
@@ -966,7 +962,7 @@ function toggleEmegency(index) {
 // update contact function
 function updateContact(index) {
   currentIndex = index;
-  console.log(index);
+
   if (contactList[index].avatar == "") {
     //have no img
     //display first char of your name in modal
@@ -985,9 +981,8 @@ function updateContact(index) {
                     class="h-100 w-100 object-fit-cover rounded-circle"
                     alt="melad"
                   />`;
-
     avatarPathInput.value = contactList[index].avatar.split("/")[2];
-  }
+  } //avatarPathInput : hidden input
 
   fullNameInpt.value = contactList[index].name;
   phoneInput.value = contactList[index].phone;
